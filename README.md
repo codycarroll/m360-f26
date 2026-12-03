@@ -35,7 +35,7 @@ One optional supplement, keyed by chapter to the schedule below:
 |Week 14| 11/23-11/25 | Hypothesis testing, continued: one- and two-sided alternatives, the one-sample t-test; **the chi-square goodness-of-fit test (Wed 11/25)**, run on the class's own drop data | Ch. 10 | remote class Mon 11/23 and Wed 11/25; no class Fri 11/27 (Thanksgiving) |
 |Week 15| 11/30-12/4 | Two-sample and paired t-tests | Ch. 10 | **Exam 2 review: Mon 11/30**; **Midterm Exam 2: Wed 12/2** (coverage announced in class); **HW6 due Mon 11/30** |
 |Week 16| 12/7-12/9 | Inference for regression: the slope test and interval, confidence versus prediction intervals; course wrap-up & final project work | Ch. 11 | last day of classes Wed 12/9 |
-|Finals| Mon 12/14 | **Final project due** | - | First day of finals week; **HW7 due Mon 12/14** |
+|Finals| 12/14-12/17 | **Final project due Thu 12/17** | - | Finals week; **HW7 due Mon 12/14** |
 
 ## Build Days
 
@@ -121,9 +121,9 @@ Your grade in this course will be computed according to the following weights:
 
 **Final Project: 20%**
 
-- There is **no final exam**. In its place there is a **final project**, due **Monday, December 14**, the first day of finals week.
-- **Data is collected by build team.** Each of the five teams runs **120 drops from the center position** on the board we build this term (see **Build Days** below) and records its own bin counts. All five datasets are posted, so every student works from the same 600 drops.
-- **The write-up is individual.** From the data: estimate the deflection probability *p* and give a confidence interval for it; test your own team's counts against B(10, 0.5) with a chi-square goodness-of-fit test that uses all 11 bins; repeat the test on the pooled 600; **repeat it once more against the normal distribution the CLT predicts**, N(5, 2.5), giving each bin *k* the normal area from *k* − 0.5 to *k* + 0.5, and say whether your data can tell the two models apart; test the five teams against one another for homogeneity; and argue from those results whether the board is biased, including where the idealized model breaks down (wall reflections, peg bias, release variation) and what each test did and did not have the power to detect.
+- There is **no final exam**. In its place there is a **final project**, due **Thursday, December 17**, during finals week.
+- **Data is collected by build team.** Each of the five teams runs **120 drops from the center position** on the board we build this term (see **Build Days** below) and records its own bin counts. All five datasets are posted, so every student works from the same pooled drops.
+- **The write-up is individual.** From the data: estimate the deflection probability *p* and give a confidence interval for it; test your own team's counts against B(10, 0.5) with a chi-square goodness-of-fit test that uses all 11 bins; repeat the test on the pooled drops; **repeat it once more against the normal distribution the CLT predicts**, N(5, 2.5), giving each bin *k* the normal area from *k* − 0.5 to *k* + 0.5; and argue from those results whether the board is biased, including where the idealized model breaks down (wall reflections, peg bias, release variation) and whether your data can detect it.
 - The full rubric will be posted on Canvas well before the end of the term.
 
 **In-Class Participation: 20%**
